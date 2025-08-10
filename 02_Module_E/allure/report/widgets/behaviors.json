@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"8897bec722c84b6a83f9eb98fa0234bd","name":"customer","statistic":{"failed":0,"broken":0,"skipped":0,"passed":5,"unknown":0,"total":5}},{"uid":"3b7002b8dd367666d5eca98a37c113ee","name":"project测单元试","statistic":{"failed":0,"broken":0,"skipped":0,"passed":5,"unknown":0,"total":5}}]}
